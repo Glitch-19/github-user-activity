@@ -2,7 +2,7 @@
 
 A minimal command-line GitHub activity tracker written in Node.js. It fetches and displays recent public activity for a GitHub user using the GitHub Events API and uses only Node's built-in features (no external dependencies).
 
-Project URL: https://github.com/Glitch-19/github-user-activity
+Project URL: https://roadmap.sh/projects/github-user-activity
 
 Roadmap URL: https://roadmap.sh/projects/github-user-activity
 
